@@ -1,4 +1,4 @@
-[Enumerator]()
+[Enumerator](Enumerator)
 
 [Scripting.FileSystemObject]()
 
