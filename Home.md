@@ -1,9 +1,14 @@
-[Enumerator](Enumerator)
+### Global
 
-[Scripting.FileSystemObject]()
+* [Enumerator](Enumerator)
 
-[TextStream]()
+* [WScript](WScript)
 
-[WScript.WshShell]()
+* [WSH](WScript) -- Shortcut to WScript
 
-[WScript]()
+### [Scripting.FileSystemObject](Scripting.FileSystemObject)
+* [TextStream](TextStream)
+
+
+### [WScript.WshShell]()
+
